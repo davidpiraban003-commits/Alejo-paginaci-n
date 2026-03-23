@@ -1,0 +1,42 @@
+h1{
+    margin-top:20px;
+    color:#e4b807e0;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+
+}
+
+
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#a21cea;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+/* TARJETAS */
+.card{
+    border-radius:12px;
+    padding:15px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.08);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover{
+    transform: translateY(-4px);
+    box-shadow:0 10px 18px rgba(243, 240, 240, 0.975);
+}
+
+img{
+    width:100px;
+}
+
+/* COLORES SUAVES POR TIPO */
